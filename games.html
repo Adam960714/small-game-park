@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小遊戲列表｜小遊戲樂園</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="index.html">小遊戲樂園</a>
+    <nav class="site-nav"><a href="games.html">小遊戲列表</a></nav>
+    <form class="search-form" action="games.html">
+      <input name="q" type="search" placeholder="搜尋" aria-label="搜尋遊戲">
+      <button aria-label="送出搜尋">⌕</button>
+    </form>
+  </header>
+  <main class="page-main games-main">
+    <div class="page-heading">
+      <h1>小遊戲列表</h1>
+      <a class="pill-button" href="index.html">回首頁</a>
+    </div>
+    <section class="train-list" id="gameList" aria-label="遊戲列表"></section>
+  </main>
+  <footer class="site-footer"><p>© 2026 小遊戲樂園</p></footer>
+  <script src="js/common.js"></script>
+  <script src="js/games.js"></script>
+</body>
+</html>

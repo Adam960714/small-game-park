@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小遊戲樂園</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="index.html">小遊戲樂園</a>
+    <nav class="site-nav"><a href="games.html">小遊戲列表</a></nav>
+    <form class="search-form" action="games.html">
+      <input name="q" type="search" placeholder="搜尋" aria-label="搜尋遊戲">
+      <button aria-label="送出搜尋">⌕</button>
+    </form>
+  </header>
+
+  <main class="home-main">
+    <section class="entrance">
+      <div class="cloud-layer" aria-hidden="true">
+        <span class="cloud cloud-one"></span>
+        <span class="cloud cloud-two"></span>
+        <span class="cloud cloud-three"></span>
+        <span class="cloud cloud-four"></span>
+      </div>
+      <div class="gate">
+        <img class="gate-art" src="images/gate.png" alt="小遊戲樂園入口" />
+        <a class="entrance-button" href="#wheelSection">進入樂園</a>
+        <span class="down-arrow" aria-hidden="true">↓</span>
+      </div>
+    </section>
+
+    <section class="wheel-section" id="wheelSection" aria-label="遊樂園摩天輪">
+      <div class="wheel-cloud-layer" aria-hidden="true">
+          <span class="wheel-cloud wheel-cloud-a"></span>
+          <span class="wheel-cloud wheel-cloud-b"></span>
+          <span class="wheel-cloud wheel-cloud-c"></span>
+        </div>
+        <div class="ferris-wheel">
+          <div class="wheel-legs" aria-hidden="true"><i></i><i></i></div>
+        <div class="wheel-rotor" id="wheelRotor">
+          <div class="wheel-rim"></div>
+          <div class="wheel-spokes" aria-hidden="true"></div>
+          <div class="wheel-cars" id="wheelCars"></div>
+        </div>
+        <div class="wheel-hub"><a href="games.html">查看遊戲列表</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© 2026 小遊戲樂園</p></footer>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
